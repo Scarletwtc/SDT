@@ -1,0 +1,17 @@
+A car has the following features:
+
+-brand (required)
+-production year(required)
+-engine power(required)
+-fuel type(required)
+-chassis number(required)
+-sound system (optional, default is Sound.RadioCD)
+-navigation (optional, default is Navigation.None)
+-air conditioning (optional, default is Air.MANUAL)
+
+Use a Builder pattern so that different combinations of parameters are used to construct car objects. The object has to be immutable.
+
+eg.
+Car fordTrend=new Car.Builder(“Ford”,2009,87,”diesel”,”XYZ”).build(); 
+Car fordTitanium=new Car.Builder(“Ford”,2018,125,”diesel”,”WWW”).sound(Sound.MP3).navigation(Navigation.SMALL).build(); 
+Car fordEco = new Car.Builder(“Ford”,2019,100,”gas”,”YHD”).air(Air.AUTO).build();

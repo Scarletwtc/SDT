@@ -1,0 +1,22 @@
+Interface MyList (with methods add (adds at the end of the list) 
+and get(int index) is implemented by three classes MyArrayList, 
+MyLinkedList and MySynchronizedList. MyArrayList is backed by an array, 
+MyLinkedList by a linkedlist and MySynchronizedList has synchronized add 
+and get methods. Interface MyList has a static method getList(enum ListType) 
+which returns the appropiate implementation. For the exercise work only with 
+integers.
+
+ 
+
+MyList arrayList =
+MyList.getList(ListType.Array);
+arrayList.add(5);
+System.out.print(arrayList.get(0));
+MyList linkedList =
+MyList.getList(ListType.LinkedList);
+linkedList.add(7);
+System.out.print(linkedList.get(0));
+MyList syncList =
+MyList.getList(ListType.SyncList);
+syncList.add(9);
+System.out.print(syncList.get(0));

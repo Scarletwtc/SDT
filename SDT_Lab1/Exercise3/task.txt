@@ -1,0 +1,12 @@
+A decorator can be used to add additional behavior to objects at runtime. 
+Reuse the MyList interface and classes from the first exercise. 
+Implement a LoggingDecorator so that each time add method is called a message is 
+displayed on the console detailing what element was added.
+
+LoggingDecorator loggedList = new LoggingDecorator(MyList.getList(ListType.Array);
+loggedList.add(5);
+// Default output displays “5 was added to the list”
+
+ 
+
+End of exercise 3
